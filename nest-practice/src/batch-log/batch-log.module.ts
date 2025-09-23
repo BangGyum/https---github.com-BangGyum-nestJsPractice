@@ -2,7 +2,7 @@ import { Module } from '@nestjs/common';
 import { BatchLogService } from './batch-log.service';
 import { BatchLogController } from './batch-log.controller';
 import { TypeOrmModule } from '@nestjs/typeorm';
-import { BatchLog } from './batch-log.entity';
+import { BatchLog } from '../../entities/batch-log.entity';
 
 @Module({
   imports: [

@@ -3,7 +3,7 @@ import { Interval, Cron } from '@nestjs/schedule';
 import { CommonCodeService } from '../common-code/common-code.service';
 import { StockCrawlerService } from './stock-crawler.service';
 import { BatchLogService } from '../batch-log/batch-log.service';
-import { BatchStatus, BatchLog } from '../batch-log/batch-log.entity';
+import { BatchStatus, BatchLog } from '../../entities/batch-log.entity';
 
 @Injectable()
 export class StockBatchService {

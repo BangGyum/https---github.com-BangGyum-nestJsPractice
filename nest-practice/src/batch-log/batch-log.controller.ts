@@ -1,7 +1,7 @@
 import { Controller } from '@nestjs/common';
 import { Body, Post } from '@nestjs/common';
 import { BatchLogService } from './batch-log.service';
-import { BatchLog } from './batch-log.entity';
+import { BatchLog } from '../../entities/batch-log.entity';
 import { ApiTags } from '@nestjs/swagger';
 
 @Controller('batch-log')

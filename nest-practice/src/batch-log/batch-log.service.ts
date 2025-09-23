@@ -1,7 +1,7 @@
 import { Injectable } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
-import { BatchLog } from './batch-log.entity';
+import { BatchLog } from '../../entities/batch-log.entity';
 
 @Injectable()
 export class BatchLogService {
